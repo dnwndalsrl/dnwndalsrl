@@ -46,6 +46,16 @@ Vue와 React를 기반으로 금융·공공·커머스 분야의 사용자 웹�
 
 `Nuxt 4` `Vue 3` `TypeScript` `OpenAI API` `Playwright` `Supabase` `GitHub Actions` `Vercel` · 개발 도구: `Codex`
 
+### [사모이로 — 사장님의 1분 경영회의](https://github.com/samoiro/hackathon)
+
+**팀 프로젝트 · 2026 AI 해커톤 · 프론트엔드 전반 개발 참여**
+
+서울시 소상공인을 위한 공공데이터·AI 기반 맞춤형 경영 브리핑 서비스입니다.
+
+**AI 개발 도구를 활용해** React·TypeScript 기반 프론트엔드 초기 환경 구성, 주요 화면 개발, 백엔드 API 연동, 카카오 지도 시각화, UI 개선 및 예외 처리 등 프론트엔드 구현 전반에 참여했습니다.
+
+`React` `TypeScript` `Vite` `TanStack Query` `Ant Design` `Kakao Maps` `AI-assisted Development`
+
 ## 📚 Studies & Collaboration
 
 - **[off-client](https://github.com/dnwndalsrl/off-client)** — 냉장고 속 유통기한 임박 식료품 나눔 커뮤니티 프로젝트 (Fork)
